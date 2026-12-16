@@ -253,7 +253,7 @@ export const PROJECTS = [
     actions: [
       {
         kind: 'live',
-        href: 'https://lambent-choux-e63b31.netlify.app/',
+        href: 'https://data-nile.baselsherif9.workers.dev/',
         label: 'Visit site',
       },
       {
@@ -292,7 +292,7 @@ export const PROJECTS = [
       ['Storefront', 'Product detail', 'Cart', 'Checkout', 'Login popup']
     ),
     actions: [
-      { kind: 'live', href: 'https://picco.netlify.app/', label: 'Visit site' },
+      { kind: 'live', href: 'https://pico.baselsherif9.workers.dev/', label: 'Visit site' },
       { kind: 'github', href: 'https://github.com/Bassel610/PICO', label: 'GitHub' },
     ],
   },
@@ -376,7 +376,7 @@ export const PROJECTS = [
     actions: [
       {
         kind: 'live',
-        href: 'https://mellow-pixie-196274.netlify.app/',
+        href: 'https://dalilk.baselsherif9.workers.dev/',
         label: 'Visit site',
       },
       {
