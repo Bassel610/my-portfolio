@@ -9,6 +9,7 @@ import {
   SHOW_MORE_STEP,
 } from '@/constants/projects';
 import CaseStudy from './case-study';
+import Earlier from './earlier';
 import ShowMore from './show-more';
 
 export default function Work() {
@@ -20,7 +21,7 @@ export default function Work() {
   return (
     <>
       <SectionHead
-        number={3}
+        number={1}
         eyebrow={WORK_SECTION.eyebrow}
         title={WORK_SECTION.title}
         right={WORK_SECTION.right}
@@ -43,6 +44,7 @@ export default function Work() {
         onShowMore={() => setVisible((v) => Math.min(total, v + SHOW_MORE_STEP))}
         onShowLess={() => setVisible(VISIBLE_BY_DEFAULT)}
       />
+      <Earlier />
     </>
   );
 }

@@ -1,42 +1,39 @@
 export const JOURNEY_SECTION = {
-  eyebrow: 'Journey',
-  title: 'How I got here.',
-  right:
-    'Three years in production, three different shapes of team. Each role taught me a different muscle.',
+  eyebrow: 'Experience',
+  title: 'From frontend to the full cycle.',
+  right: 'Three years in production, taking on more of the product each time.',
 };
 
 export const JOURNEY = [
   {
-    year: '2025 — 2026',
-    role: 'Frontend Engineer · Twindix',
+    year: 'Sep 2026 — Present',
+    role: 'Software Engineer · Twindix',
     location: 'Remote',
     body:
-      "Engineered the company's primary web platform on React + Next.js — page load down 40%, engagement up 25%. Architected the multi-user internal dashboard with dynamic report generation, PDF export, and subscription management. Modernized the legacy stack along the way.",
-    chips: ['React', 'Next.js', 'MUI', 'jsPDF', 'REST'],
+      'Own features end to end: planning with stakeholders, database and API design, full-stack development, testing, deployment, and production support.',
+    chips: ['Next.js', 'TypeScript', 'Laravel', 'MariaDB', 'Docker', 'CI/CD'],
     current: true,
   },
   {
-    year: '2024 — 2025',
-    role: 'Frontend Developer · Vision Dimension',
+    year: 'Sep 2025 — Aug 2026',
+    role: 'Front-End Developer · Twindix',
+    location: 'Remote',
+    body:
+      'Rebuilt the main web platform with React and Next.js, cutting page load time by about 40%. Built a dashboard for three user roles with reports, PDF export, and subscriptions.',
+    chips: ['React', 'Next.js', 'Material UI', 'REST'],
+  },
+  {
+    year: 'Sep 2024 — Mar 2025',
+    role: 'Front-End Developer · Vision Dimension',
     location: 'Nasr City, Cairo',
-    body:
-      'Built high-performance ERP modules — Accounting, HR, Inventory — on Next.js + MUI. Cut development time on future features by extracting a reusable component library. End-to-end manual validation kept workflow accuracy at 100% across complex enterprise modules.',
-    chips: ['Next.js', 'Material UI', 'REST', 'Manual QA'],
+    body: 'Built the Accounting and HR modules of an ERP system, with complex forms and large data sets.',
+    chips: ['Next.js', 'TypeScript', 'Redux', 'Zustand'],
   },
   {
-    year: '2023 — 2024',
-    role: 'Frontend Developer · Rboua Company',
+    year: 'Aug 2023 — Sep 2024',
+    role: 'Front-End Developer · Rboua Company',
     location: '6 October, Giza',
-    body:
-      'Maintained responsive web apps in React, integrated with REST and GraphQL endpoints, and ran cross-browser / cross-device QA passes. Filed bugs against my own code in the same tracker as everyone else — a habit I still keep.',
-    chips: ['React', 'JavaScript', 'GraphQL', 'Node.js'],
-  },
-  {
-    year: 'Currently studying',
-    role: 'Continuous learning',
-    location: 'Self-paced, online',
-    body:
-      'Working through Data Structures, Algorithms, and Node.js at Cloud Native Base Camp; Database Fundamentals at MaharaTech. The CS muscles that the day job uses without naming.',
-    chips: ['DSA', 'Algorithms', 'Node.js', 'SQL'],
+    body: 'Built and maintained responsive web applications connected to REST and GraphQL APIs.',
+    chips: ['React', 'JavaScript', 'GraphQL'],
   },
 ];

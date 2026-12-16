@@ -9,7 +9,7 @@ export default function Skills() {
   return (
     <>
       <SectionHead
-        number={2}
+        number={5}
         eyebrow={SKILLS_SECTION.eyebrow}
         title={SKILLS_SECTION.title}
         right={SKILLS_SECTION.right}
@@ -17,7 +17,7 @@ export default function Skills() {
       <Box
         sx={{
           display: 'grid',
-          gridTemplateColumns: { xs: '1fr', md: 'repeat(3, minmax(0, 1fr))' },
+          gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, minmax(0, 1fr))', lg: 'repeat(4, minmax(0, 1fr))' },
           gap: { xs: 2, md: 2.5 },
         }}
       >

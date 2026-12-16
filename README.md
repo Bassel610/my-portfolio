@@ -103,7 +103,7 @@ This project is licensed under the **MIT License** — see [LICENSE](./LICENSE) 
 
 ## 👤 Author
 
-**Basel Sherif** — Front-end Developer
+**Basel Sherif** — Software Engineer
 
 - 🐙 GitHub: [@Bassel610](https://github.com/Bassel610)
 - 💼 LinkedIn: [basel-sherif-68330a217](https://www.linkedin.com/in/basel-sherif-68330a217)

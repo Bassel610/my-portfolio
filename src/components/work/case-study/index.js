@@ -5,15 +5,15 @@ import { MetaCard } from '@/components/shared';
 import Gallery from '../gallery';
 import Header from './header';
 import Overview from './overview';
-import Features from './features';
+import Decisions from './decisions';
 
-function metaItems(meta) {
+function metaItems({ role, stack, ai, note }) {
   return [
-    { label: 'Stack', value: meta.stack.join(' · ') },
-    { label: 'Role', value: meta.role },
-    { label: 'Timeline', value: meta.timeline },
-    { label: 'Reach', value: meta.reach },
-  ];
+    { label: 'Role', value: role },
+    { label: 'Stack', value: stack.join(' · ') },
+    ai && { label: 'AI', value: ai },
+    note && { label: 'Note', value: note },
+  ].filter(Boolean);
 }
 
 export default function CaseStudy({ project, index, hidden }) {
@@ -47,9 +47,9 @@ export default function CaseStudy({ project, index, hidden }) {
           />
         </Box>
         <Box sx={{ gridArea: 'body', display: 'flex', flexDirection: 'column', gap: 3, pt: 1 }}>
-          <Overview paragraphs={project.overview} />
-          <Features items={project.features} />
-          <MetaCard items={metaItems(project.meta)} columns={2} />
+          <Overview text={project.overview} />
+          <Decisions items={project.decisions} />
+          <MetaCard items={metaItems(project.meta)} columns={1} />
         </Box>
       </Box>
     </Reveal>

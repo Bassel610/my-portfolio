@@ -1,8 +1,8 @@
 export const CONTACT_SECTION = {
   eyebrow: 'Contact',
-  title: "Looking for a frontend engineer? Let's talk.",
+  title: "Need a software engineer? Let's talk.",
   right:
-    'Open to frontend roles, contract-to-hire, and embedded engagements. Tell me a bit about your team, your stack, and the seat you\'re hiring for.',
+    'Open to full-time and contract software engineering roles. Tell me about your team and the product.',
   reply: 'Usually reply within 24h. Cairo time.',
 };
 

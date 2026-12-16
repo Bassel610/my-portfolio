@@ -2,17 +2,17 @@
 import { Box } from '@mui/material';
 import { Reveal } from '@/atoms';
 import { SectionHead } from '@/components/shared';
-import { PRINCIPLES, APPROACH_SECTION } from '@/constants/principles';
-import PrincipleCell from './cell';
+import { PROCESS, PROCESS_SECTION } from '@/constants/process';
+import ProcessCell from './cell';
 
-export default function Approach() {
+export default function Process() {
   return (
     <>
       <SectionHead
-        number={4}
-        eyebrow={APPROACH_SECTION.eyebrow}
-        title={APPROACH_SECTION.title}
-        right={APPROACH_SECTION.right}
+        number={2}
+        eyebrow={PROCESS_SECTION.eyebrow}
+        title={PROCESS_SECTION.title}
+        right={PROCESS_SECTION.right}
       />
       <Reveal>
         <Box
@@ -30,14 +30,8 @@ export default function Approach() {
             overflow: 'hidden',
           }}
         >
-          {PRINCIPLES.map((p, i) => (
-            <PrincipleCell
-              key={p.title}
-              index={i + 1}
-              title={p.title}
-              body={p.body}
-              icon={p.icon}
-            />
+          {PROCESS.map((step, i) => (
+            <ProcessCell key={step.title} index={i + 1} {...step} />
           ))}
         </Box>
       </Reveal>

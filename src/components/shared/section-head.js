@@ -45,7 +45,7 @@ export default function SectionHead({ number, eyebrow, title, right }) {
             justifyContent: { xs: 'center', md: 'space-between' },
             alignItems: { xs: 'center', md: 'flex-end' },
             gap: { xs: 2, md: 4 },
-            flexWrap: 'wrap',
+            flexWrap: { xs: 'wrap', md: 'nowrap' },
             textAlign: { xs: 'center', md: 'left' },
           }}
         >
@@ -70,7 +70,8 @@ export default function SectionHead({ number, eyebrow, title, right }) {
                 fontSize: '0.92rem',
                 lineHeight: 1.55,
                 maxWidth: 320,
-                textAlign: { xs: 'center', md: 'right' },
+                minWidth: { md: 260 },
+                textAlign: { xs: 'center', md: 'left' },
               }}
             >
               {right}

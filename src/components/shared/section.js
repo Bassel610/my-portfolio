@@ -8,7 +8,7 @@ export default function Section({ id, plate = false, children, py = true }) {
       id={id}
       sx={{
         position: 'relative',
-        py: py ? { xs: '90px', md: '140px' } : 0,
+        py: py ? { xs: '64px', md: '100px' } : 0,
         background: plate ? 'var(--plate)' : 'transparent',
         borderTop: plate ? '1px solid var(--line)' : 'none',
         borderBottom: plate ? '1px solid var(--line)' : 'none',

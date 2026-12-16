@@ -6,16 +6,7 @@ import {
 } from '@/components/error';
 import { Nav, Footer } from '@/components/shared';
 import { GrainOverlay } from '@/atoms';
-import {
-  Hero,
-  About,
-  Skills,
-  Work,
-  Approach,
-  Journey,
-  Services,
-  Contact,
-} from '@/views';
+import { Hero, Work, Process, Ai, Journey, Skills, Cv, Contact } from '@/views';
 
 export default function Home() {
   return (
@@ -26,12 +17,12 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <About />
-        <Skills />
         <Work />
-        <Approach />
+        <Process />
+        <Ai />
         <Journey />
-        <Services />
+        <Skills />
+        <Cv />
         <Contact />
       </main>
       <Footer />

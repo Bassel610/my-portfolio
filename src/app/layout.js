@@ -25,22 +25,22 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: 'Basel Sherif — Frontend Engineer',
+  title: 'Basel Sherif — Software Engineer',
   description:
-    'Frontend engineer based in Cairo. Production React / Next.js — design systems, dashboards, marketing sites, real-time UIs.',
+    'Software engineer based in Cairo. Full-stack web products from idea to production: analysis, design, development, testing, deployment, and maintenance.',
   authors: [{ name: 'Basel Sherif' }],
   creator: 'Basel Sherif',
   publisher: 'Basel Sherif',
   openGraph: {
-    title: 'Basel Sherif — Frontend Engineer',
-    description: 'Production React / Next.js. Design systems, dashboards, real-time UIs.',
+    title: 'Basel Sherif — Software Engineer',
+    description: 'Full-stack web products, from idea to production.',
     type: 'website',
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Basel Sherif — Frontend Engineer',
-    description: 'Production React / Next.js. Design systems, dashboards, real-time UIs.',
+    title: 'Basel Sherif — Software Engineer',
+    description: 'Full-stack web products, from idea to production.',
   },
   robots: { index: true, follow: true },
 };

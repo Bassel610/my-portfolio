@@ -9,7 +9,7 @@ export default function Journey() {
   return (
     <>
       <SectionHead
-        number={5}
+        number={4}
         eyebrow={JOURNEY_SECTION.eyebrow}
         title={JOURNEY_SECTION.title}
         right={JOURNEY_SECTION.right}
@@ -26,7 +26,7 @@ export default function Journey() {
             left: 4,
             top: 6,
             bottom: 0,
-            width: 1,
+            width: '1px',
             background: 'var(--line)',
           },
         }}

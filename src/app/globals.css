@@ -62,7 +62,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 96px;
+  scroll-padding-top: 0;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -75,7 +75,8 @@ html, body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   width: 100%;
-  overflow-x: hidden;
+  /* clip, not hidden: hidden makes the body a scroll box and breaks the sticky nav */
+  overflow-x: clip;
   transition: background-color 0.25s var(--ease-smooth),
               color 0.25s var(--ease-smooth);
 }
@@ -110,8 +111,8 @@ img, svg { display: block; max-width: 100%; }
 }
 
 /* ─── nav pill: explicit theme-aware bg so it can't leak ──── */
-.nav-pill { background: rgba(28, 25, 20, 0.7); }
-[data-theme='light'] .nav-pill { background: rgba(255, 250, 240, 0.7); }
+.nav-pill { background: rgba(28, 25, 20, 0.88); }
+[data-theme='light'] .nav-pill { background: rgba(255, 250, 240, 0.9); }
 
 /* ─── boot loader: editorial monogram + drawn-in gold rule ───── */
 #boot-loader {

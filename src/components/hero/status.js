@@ -11,6 +11,7 @@ export default function Status() {
         alignItems: { xs: 'center', md: 'flex-start' },
         gap: { xs: 1.25, md: 0.85 },
         flexWrap: 'wrap',
+        justifyContent: 'center',
         mt: { md: 1 },
       }}
     >

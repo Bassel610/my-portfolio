@@ -1,16 +1,16 @@
 export const HERO = {
-  eyebrow: 'BASEL SHERIF — FRONTEND ENGINEER',
-  headlineLead: 'Crafting interfaces that feel',
-  headlineHighlight: 'inevitable',
-  headlineTail: ', from React to the runtime.',
+  eyebrow: 'BASEL SHERIF — SOFTWARE ENGINEER',
+  headlineLead: 'I take software from idea to',
+  headlineHighlight: 'production',
+  headlineTail: '.',
   sub:
-    'I design and build production-grade frontends — the kind that ship, scale, and stay maintainable',
+    'I plan, design, build, test, deploy, and maintain full-stack web products. AI helps me move faster; the decisions stay mine.',
   ctas: [
     { href: '#work', label: 'View work', variant: 'solid' },
-    { href: '#contact', label: 'Get in touch', variant: 'outline' },
+    { href: '#cv', label: 'See my CV', variant: 'outline' },
   ],
   status: {
-    dot: 'Open to frontend roles',
+    dot: 'Open to software engineering roles',
     line: 'Cairo · GMT+2 · Remote-friendly',
   },
 };

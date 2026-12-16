@@ -10,11 +10,11 @@ const LABEL_SX = {
   mb: 1.25,
 };
 
-export default function Features({ items }) {
+export default function Decisions({ items }) {
   return (
     <Box>
       <Typography component="h5" sx={LABEL_SX}>
-        Key features
+        Key decisions
       </Typography>
       <Box component="ul" sx={{ m: 0, p: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 1 }}>
         {items.map((item) => (
