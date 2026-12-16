@@ -8,7 +8,7 @@ export const WORK_SECTION = {
   eyebrow: 'Recent projects',
   title: 'Work I keep going back to.',
   right:
-    'A short, deliberate list. Eight live projects, two in view by default — the rest two clicks away.',
+    'A short, deliberate list. Nine live projects, two in view by default — the rest two clicks away.',
 };
 
 export const PROJECTS = [
@@ -42,6 +42,60 @@ export const PROJECTS = [
       ['Hero', 'Indicators', 'Job Bar', 'Models', 'Industries', 'Footer']
     ),
     actions: [{ kind: 'live', href: 'https://twindix.com/', label: 'Visit site' }],
+  },
+  {
+    id: 'husun',
+    title: 'Husun Institute',
+    category: 'Full-stack learning platform',
+    year: 2026,
+    pill: { tone: 'accent', label: 'Live' },
+    tag:
+      'A complete digital home for an Islamic sciences institute in Cairo — a public website, a student dashboard, and a staff admin app, all Arabic-first and running on one shared API.',
+    overview: [
+      'Built full-stack, from analysis and design docs to production. Visitors explore programs and apply online; students attend live lectures, watch recordings, submit assignments, and follow their attendance and grades; staff run admissions, the curriculum, the fatwa workflow, and the website content from one admin app.',
+      'Underneath is a TypeScript monorepo: Next.js for the public site, React + Vite for the dashboard and admin, and a **28-module NestJS API** on PostgreSQL. Live lectures are self-hosted — teachers broadcast straight from the browser, with no paid video service — and every release passes automated security scans before it ships with Docker.',
+    ],
+    features: [
+      'Three apps, one login — each with its own access rules for visitors, students, teachers, and staff.',
+      'Self-hosted live lectures: teachers go live from the browser, and each session is recorded for later viewing.',
+      'Full study cycle — admissions, courses, materials, assignments, exams, attendance, grades, and graduation.',
+      'Custom roles and fine-grained permissions, always checked on the server.',
+      'Arabic search that ignores diacritics and spelling variants, so a fatwa is found however it is typed.',
+      'RTL, mobile-first design system shared by all three apps, with Hijri and Gregorian dates.',
+    ],
+    meta: {
+      stack: [
+        'Next.js 16',
+        'React 19',
+        'TypeScript',
+        'NestJS',
+        'PostgreSQL',
+        'Tailwind CSS 4',
+        'Socket.IO',
+        'Docker',
+      ],
+      role: 'Full-stack',
+      timeline: '2026',
+      reach: 'Public site + student dashboard + staff admin',
+    },
+    slides: slidesFor(
+      'husun',
+      [1, 3, 4, 5, 6, 7, 8, 9, 2],
+      [
+        'Home',
+        'Student home',
+        'Subject',
+        'Calendar',
+        'Progress',
+        'Admin overview',
+        'Live lectures',
+        'Roles',
+        'Programs',
+      ]
+    ),
+    actions: [
+      { kind: 'live', href: 'https://husun-institute.com/', label: 'Visit site' },
+    ],
   },
   {
     id: 'twindix-performance-indicator',
