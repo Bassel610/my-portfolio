@@ -11,7 +11,7 @@
 [![Framer Motion](https://img.shields.io/badge/Framer%20Motion-11-0055FF?logo=framer&logoColor=white)](https://www.framer.com/motion/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[🚀 Live Demo](https://basels-portfolio.netlify.app)
+[🚀 Live Demo](https://my-portfolio-e5u.pages.dev)
 
 </div>
 
