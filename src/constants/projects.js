@@ -327,7 +327,7 @@ export const PROJECTS = [
     actions: [
       {
         kind: 'live',
-        href: 'https://linas-portfolio.netlify.app/',
+        href: 'https://linas-portfolio.baselsherif9.workers.dev/',
         label: 'Visit site',
       },
       {
