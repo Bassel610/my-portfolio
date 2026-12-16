@@ -83,7 +83,7 @@ export const PROJECTS = [
     actions: [
       {
         kind: 'live',
-        href: 'https://twindix-performance-indicator.netlify.app/login',
+        href: 'https://linkiks.com/login',
         label: 'Live demo',
       },
     ],
